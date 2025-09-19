@@ -1,0 +1,65 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-box{
+    background: #ffffffc9;
+    padding: 28px 36px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(52,52,52,0.18);
+    width:340px;
+}
+.form-box h2{
+    text-align: center;
+    color: #434343;
+    margin-bottom: 24px;
+}
+input[type="text"],
+input[type="text"],
+input[type="email"]
+{width: 100%;
+    padding: 7px;
+    margin-bottom: 16px;
+    border: 1px solid #b1b1b1;
+    border-radius: 4px;
+    font-size: 15px;
+    background: #f7f7f7;
+
+}
+ button,input[type='sumbit']{
+    background: #2096f3;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding:  9px 18px;
+    margin-right: 7px;
+    font-size: 15px;
+    cursor:pointer;
+    transition: background 0.15s;
+ }
+ button[type='button'],input[type="button"]{
+    
+ background: #9ff320;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding:  9px 18px;
+    margin-right: 7px;
+    font-size: 15px;
+    cursor:pointer;
+    transition: background 0.15s;}
+ button:hover,input[type="submit"]:hover{
+    background: #1565c0;
+ }
+ button[type="reset"]:hover,input[type='reset']:hover{
+    background-color: #ffaa00;
+ }
+ .red,span{
+    font-size: 12px;
+    color:#d8000c;
+    margin-bottom: 10px;
+    display: block;
+ } 

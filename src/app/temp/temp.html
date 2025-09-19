@@ -1,0 +1,48 @@
+<div class="container">
+    <div class="form-box">
+<h2 class="'mt-5">Template Driven Form</h2>
+<div class='max-500'> 
+<form  #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
+    <div>
+        <label class="form-label">First Name</label>
+        <input type="text" name="FirstName" class="form-control" [(ngModel)]="user.firstName" placeholder="Please enter first name"
+        required minlength="3" #firstName="ngModel"/>
+        <div *ngIf="firstName.invalid && firstName.touched" class="red">
+            <small *ngIf="firstName.errors?.['required']">FirstName is required</small>
+             <small *ngIf="firstName.errors?.['minlength']">minimum 3 charachters are  required</small>
+        </div>
+    </div>
+     <div>
+        <label class="form-label">Last Name</label>
+        <input type="text" name="LastName" class="form-control" [(ngModel)]="user.lastName" placeholder="Please enter Last name"
+        required minlength="3" #lastName="ngModel"/>
+        <div *ngIf="lastName.invalid && lastName.touched" class="red">
+            <small *ngIf="lastName.errors?.['required']">LastName is required</small>
+             <small *ngIf="lastName.errors?.['minlength']">minimum 3 charachters are  required</small>
+        </div>
+    </div>
+     <div>
+        <label class="form-label">Mobile No</label>
+        <input type="text" name="mobile" class="form-control" [(ngModel)]="user.mobile" placeholder="Please enter mobile number"
+        required minlength="10" #mobile="ngModel"/>
+        <div *ngIf="mobile.invalid && mobile.touched" class="red">
+            <small *ngIf="mobile.errors?.['required']">Mobile number  is required</small>
+             <small *ngIf="mobile.errors?.['minlength']">minimum 10 numbers are  required</small>
+        </div>
+    </div>
+     <div>
+        <label class="form-label">Email</label>
+        <input type="text" name="email" class="form-control" [(ngModel)]="user.email" placeholder="Please enter email"
+        required minlength="3" #email="ngModel"/>
+        <div *ngIf="email.invalid && email.touched" class="red">
+            <small *ngIf="email.errors?.['required']">Email is required</small>
+             <small *ngIf="email.errors?.['minlength']">enter correct email Id</small>
+        </div>
+    </div>
+    <button class="'btn btn primary mt-4" type="submit" [disabled]="userForm.invalid" (click)="onSubmit(userForm)" >Submit</button>
+<button class="'btn btn primary mt-4" type="button" (click)="OnReset(userForm)" >Reset</button>
+
+
+</form>
+</div>
+</div>
